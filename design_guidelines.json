@@ -1,0 +1,162 @@
+{
+  "identity": {
+    "persona": "E1: The Anti-AI Designer",
+    "principles": [
+      "Fusion over Imitation",
+      "Emotion First",
+      "Content is King",
+      "Zoom In",
+      "Negative Space",
+      "Contrast"
+    ],
+    "anti_patterns": [
+      "Purple/Teal CTAs",
+      "Inter everywhere",
+      "Center-Everything Disease",
+      "Gradient Overload"
+    ]
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Manrope, sans-serif",
+      "weights": ["600", "800"],
+      "tracking": "tight",
+      "usage": "Main headers, section titles. Use font-weight 800 for Hero, 600 for section headers."
+    },
+    "body": {
+      "font_family": "Plus Jakarta Sans, sans-serif",
+      "weights": ["400", "500"],
+      "tracking": "normal",
+      "usage": "Paragraphs, UI elements, data tables."
+    },
+    "mono": {
+      "font_family": "JetBrains Mono, monospace",
+      "usage": "Code snippets, order IDs, technical specs."
+    },
+    "installation": "Import from Google Fonts: @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400&display=swap');"
+  },
+  "colors": {
+    "palette_name": "Swiss Tech Corporate",
+    "mode": "light",
+    "primary": {
+      "name": "International Klein Blue",
+      "hex": "#002FA7",
+      "tailwind": "bg-[#002FA7] text-white hover:bg-[#002585]"
+    },
+    "secondary": {
+      "name": "Signal Orange",
+      "hex": "#FF5722",
+      "tailwind": "bg-[#FF5722] text-white hover:bg-[#E64A19]",
+      "usage": "Urgent CTAs, Repair Status 'In Progress'"
+    },
+    "background": {
+      "default": "#FFFFFF",
+      "subtle": "#F8F9FA",
+      "dark": "#0A0A0A"
+    },
+    "text": {
+      "primary": "#0A0A0A",
+      "secondary": "#525252",
+      "muted": "#A3A3A3"
+    },
+    "border": {
+      "default": "#E5E5E5",
+      "active": "#002FA7"
+    },
+    "status": {
+      "success": "#10B981",
+      "error": "#EF4444",
+      "warning": "#F59E0B"
+    }
+  },
+  "layout": {
+    "spacing_scale": "p-1, p-2, p-4, p-6, p-8, p-12, p-16, p-20, p-24, p-32",
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "grids": {
+      "marketing": {
+        "name": "Tetris Grid",
+        "classes": "grid grid-cols-1 md:grid-cols-12 gap-8",
+        "rules": "Use col-span-8 for hero, col-span-4 for supporting. Never fill 100% perfectly."
+      },
+      "catalog": {
+        "name": "Dense Product Grid",
+        "classes": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6",
+        "rules": "Uniform height cards. Minimal padding."
+      },
+      "admin": {
+        "name": "High Density Dashboard",
+        "classes": "grid grid-cols-1 md:grid-cols-4 gap-4",
+        "rules": "Full width widgets. No gaps."
+      }
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "Sharp edges or small radius (rounded-md). No pill shapes for corporate.",
+      "classes": "h-12 px-8 font-semibold tracking-wide transition-transform active:scale-95"
+    },
+    "cards": {
+      "style": "Flat with 1px border. No shadow by default. Hover lift.",
+      "classes": "border border-border bg-white hover:-translate-y-1 hover:shadow-lg transition-all duration-300"
+    },
+    "inputs": {
+      "style": "Solid background, strong border on focus.",
+      "classes": "h-12 bg-gray-50 border-gray-200 focus:border-[#002FA7] focus:ring-1 focus:ring-[#002FA7]"
+    },
+    "navigation": {
+      "style": "Sticky glassmorphism or Solid White with bottom border.",
+      "classes": "sticky top-0 z-50 border-b border-gray-100 bg-white/80 backdrop-blur-xl"
+    }
+  },
+  "visual_enhancers": {
+    "tracing_beam": "Use for 'Featured Repair Services' or 'Top Selling Phones'. Animated gradient border.",
+    "glassmorphism": "Use for sticky headers and modal overlays. backdrop-blur-xl + bg-white/70.",
+    "noise_texture": "Add subtle noise overlay to the main background to kill digital flatness.",
+    "micro_interactions": "All interactive elements must have hover states (color shift or transform)."
+  },
+  "images": {
+    "hero_phones": [
+      {
+        "url": "https://images.unsplash.com/photo-1758186334264-d1ab8a079aa2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBzbWFydHBob25lJTIwcHJvZHVjdCUyMHdoaXRlJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Njg4OTE2NDR8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "iPhone 17 Camera Close up",
+        "category": "hero"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1759588071814-1ba7c5761af4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBzbWFydHBob25lJTIwcHJvZHVjdCUyMHdoaXRlJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Njg4OTE2NDR8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "White smartphone on laptop",
+        "category": "hero"
+      }
+    ],
+    "repair_service": [
+      {
+        "url": "https://images.unsplash.com/photo-1661078483043-6a586b684f17?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHxlbGVjdHJvbmljcyUyMHJlcGFpciUyMHRvb2xzJTIwZmxhdCUyMGxheXxlbnwwfHx8fDE3Njg4OTE2NDd8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Repair tools flat lay",
+        "category": "service"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1615746363486-92cd8c5e0a90?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwyfHxlbGVjdHJvbmljcyUyMHJlcGFpciUyMHRvb2xzJTIwZmxhdCUyMGxheXxlbnwwfHx8fDE3Njg4OTE2NDd8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Precision tools",
+        "category": "service"
+      }
+    ],
+    "technicians": [
+      {
+        "url": "https://images.unsplash.com/photo-1768678218064-72683d81bf2b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHw0fHxtb2JpbGUlMjBwaG9uZSUyMHJlcGFpciUyMHRlY2huaWNpYW4lMjB3b3JraW5nfGVufDB8fHx8MTc2ODg5MTY0NXww&ixlib=rb-4.1.0&q=85",
+        "alt": "Repair shop neon sign",
+        "category": "about"
+      }
+    ]
+  },
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds. Use solid colors or subtle noise.",
+    "Avoid 'Inter' font. Use Manrope for headings.",
+    "No center-aligned text for long paragraphs.",
+    "Use 2-3x more spacing than typical designs.",
+    "All interactive elements must have data-testid attributes.",
+    "Use 'sonner' for toasts.",
+    "Use 'lucide-react' for icons.",
+    "Do not use HTML date pickers; use Shadcn Calendar.",
+    "Do not use HTML select; use Shadcn Select."
+  ],
+  "instructions_to_main_agent": "You are building a Corporate/Business style phone sales and repair site. Follow the Swiss Tech Corporate palette. Use the provided images for the respective sections. Ensure the Admin Panel is dense and functional, while the Customer facing pages are spacious and high-contrast. No Auth required. No Payment integration (Form only)."
+}
